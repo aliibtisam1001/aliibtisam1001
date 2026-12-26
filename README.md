@@ -157,7 +157,7 @@ The agent interprets the speech and authors the edit. A local Python helper prep
 
 | Project Detail | Target / Coverage |
 | :--- | :---: |
-| Release | v1.0.0 |
+| Release | v1.0.1 |
 | Video output target | 1080 x 1920, 30 fps |
 | Speech loudness target | Near -14 LUFS |
 | Regression CI | Linux and Windows; Python 3.10 and 3.12 |
@@ -173,7 +173,7 @@ The agent interprets the speech and authors the edit. A local Python helper prep
 ![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
 
 [![View Repository](https://img.shields.io/badge/View%20Repository-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill)
-[![Download Skill](https://img.shields.io/badge/Download%20Skill-v1.0.0-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill/releases/download/v1.0.0/reel-editor-skill-1.0.0.zip)
+[![Download Skill](https://img.shields.io/badge/Download%20Skill-v1.0.1-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill/releases/download/v1.0.1/reel-editor-skill-1.0.1.zip)
 
 [Setup and installation](https://github.com/aliibtisam1001/reel-editor-skill#readme) | [Demo walkthrough](https://github.com/aliibtisam1001/reel-editor-skill/blob/main/docs/DEMO_WALKTHROUGH.md)
 
