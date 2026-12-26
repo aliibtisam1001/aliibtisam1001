@@ -147,7 +147,39 @@ flowchart LR
 
 ---
 
-### 02. Customer Churn Intelligence
+### 02. Reel Editor Skill
+
+**Portable AI-Agent Skill for Video Editing**
+
+A self-contained skill that lets coding agents turn talking-head videos into vertical reels with short captions, highlighted words, animated titles, progressive lists, and speech-timed punch-in zooms.
+
+The agent interprets the speech and authors the edit. A local Python helper prepares the footage, checks the layout, and renders the final MP4. Install the standalone skill ZIP in a coding agent with local file and command access.
+
+| Project Detail | Target / Coverage |
+| :--- | :---: |
+| Release | v1.0.0 |
+| Video output target | 1080 x 1920, 30 fps |
+| Speech loudness target | Near -14 LUFS |
+| Regression CI | Linux and Windows; Python 3.10 and 3.12 |
+
+[![Tests](https://github.com/aliibtisam1001/reel-editor-skill/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/aliibtisam1001/reel-editor-skill/actions/workflows/tests.yml)
+
+**Technology Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![HyperFrames](https://img.shields.io/badge/HyperFrames-A855F7?style=flat-square)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill)
+[![Download Skill](https://img.shields.io/badge/Download%20Skill-v1.0.0-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill/releases/download/v1.0.0/reel-editor-skill-1.0.0.zip)
+
+[Setup and installation](https://github.com/aliibtisam1001/reel-editor-skill#readme) | [Demo walkthrough](https://github.com/aliibtisam1001/reel-editor-skill/blob/main/docs/DEMO_WALKTHROUGH.md)
+
+---
+
+### 03. Customer Churn Intelligence
 
 **Explainable Machine Learning for Customer Retention**
 
@@ -185,38 +217,6 @@ flowchart LR
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-A855F7?style=for-the-badge&logo=streamlit&logoColor=white)](https://customer-churn-prediction-by-ali-ibtisam.streamlit.app/)
-
----
-
-### 03. Reel Editor Skill
-
-**Portable AI-Agent Skill for Video Editing**
-
-A self-contained skill that lets coding agents turn talking-head videos into vertical reels with short captions, highlighted words, animated titles, progressive lists, and speech-timed punch-in zooms.
-
-The agent interprets the speech and authors the edit. A local Python helper prepares the footage, checks the layout, and renders the final MP4. Install the standalone skill ZIP in a coding agent with local file and command access.
-
-| Project Detail | Target / Coverage |
-| :--- | :---: |
-| Release | v1.0.0 |
-| Video output target | 1080 x 1920, 30 fps |
-| Speech loudness target | Near -14 LUFS |
-| Regression CI | Linux and Windows; Python 3.10 and 3.12 |
-
-[![Tests](https://github.com/aliibtisam1001/reel-editor-skill/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/aliibtisam1001/reel-editor-skill/actions/workflows/tests.yml)
-
-**Technology Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![HyperFrames](https://img.shields.io/badge/HyperFrames-A855F7?style=flat-square)
-![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
-
-[![View Repository](https://img.shields.io/badge/View%20Repository-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill)
-[![Download Skill](https://img.shields.io/badge/Download%20Skill-v1.0.0-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill/releases/download/v1.0.0/reel-editor-skill-1.0.0.zip)
-
-[Setup and installation](https://github.com/aliibtisam1001/reel-editor-skill#readme) | [Demo walkthrough](https://github.com/aliibtisam1001/reel-editor-skill/blob/main/docs/DEMO_WALKTHROUGH.md)
 
 ---
 
