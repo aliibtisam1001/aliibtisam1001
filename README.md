@@ -353,9 +353,9 @@ August 2023 – August 2025
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aliibtisam1001&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=A855F7&icon_color=A855F7" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aliibtisam1001&theme=radical" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliibtisam1001&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=A855F7" alt="Top Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aliibtisam1001&theme=radical" alt="Languages by Repository"/>
 
 <br/><br/>
 
@@ -367,7 +367,9 @@ August 2023 – August 2025
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aliibtisam1001&bg_color=0d1117&color=a855f7&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aliibtisam1001&theme=radical" alt="Contribution Activity Graph"/>
+
+<sub>Stats and activity cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
 
 </div>
 
