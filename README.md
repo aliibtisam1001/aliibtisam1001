@@ -3,14 +3,14 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=Ali%20Ibtisam&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20AI%20Security&descSize=18&descAlignY=58" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,24&amp;height=240&amp;section=header&amp;text=Ali%20Ibtisam&amp;fontSize=65&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20AI%20Security&amp;descSize=18&amp;descAlignY=58" width="100%" alt="Header"/>
 
 <img src="./avatar.png" width="150" alt="Ali Ibtisam"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=750&lines=Data+Science+Undergraduate;Junior+Machine+Learning+Engineer;AWS+Technical+Lead;Open+Source+%26+AI+Security+Contributor;Turning+Data+Into+Intelligent+Decisions" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=A855F7&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Data+Science+Undergraduate;Junior+Machine+Learning+Engineer;AWS+Technical+Lead;Open+Source+%26+AI+Security+Contributor;Turning+Data+Into+Intelligent+Decisions" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -157,10 +157,11 @@ The agent interprets the speech and authors the edit. A local Python helper prep
 
 | Project Detail | Target / Coverage |
 | :--- | :---: |
-| Release | v1.0.1 |
+| Release | [v1.0.4](https://github.com/aliibtisam1001/reel-editor-skill/releases/tag/v1.0.4) |
 | Video output target | 1080 x 1920, 30 fps |
 | Speech loudness target | Near -14 LUFS |
 | Regression CI | Linux and Windows; Python 3.10 and 3.12 |
+| Regression tests | 76 per CI job; zero skips |
 
 [![Tests](https://github.com/aliibtisam1001/reel-editor-skill/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/aliibtisam1001/reel-editor-skill/actions/workflows/tests.yml)
 
@@ -173,7 +174,7 @@ The agent interprets the speech and authors the edit. A local Python helper prep
 ![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
 
 [![View Repository](https://img.shields.io/badge/View%20Repository-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill)
-[![Download Skill](https://img.shields.io/badge/Download%20Skill-v1.0.1-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill/releases/download/v1.0.1/reel-editor-skill-1.0.1.zip)
+[![Download Skill](https://img.shields.io/badge/Download%20Skill-v1.0.4-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aliibtisam1001/reel-editor-skill/releases/download/v1.0.4/reel-editor-skill-1.0.4.zip)
 
 [Setup and installation](https://github.com/aliibtisam1001/reel-editor-skill#readme) | [Demo walkthrough](https://github.com/aliibtisam1001/reel-editor-skill/blob/main/docs/DEMO_WALKTHROUGH.md)
 
@@ -353,13 +354,13 @@ August 2023 – August 2025
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aliibtisam1001&theme=radical" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aliibtisam1001&amp;theme=radical" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aliibtisam1001&theme=radical" alt="Languages by Repository"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aliibtisam1001&amp;theme=radical" alt="Languages by Repository"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=aliibtisam1001&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=aliibtisam1001&amp;theme=radical&amp;hide_border=true&amp;background=0D1117&amp;ring=A855F7&amp;fire=A855F7&amp;currStreakLabel=A855F7" alt="GitHub Streak"/>
 
 </div>
 
@@ -367,7 +368,7 @@ August 2023 – August 2025
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aliibtisam1001&theme=radical" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aliibtisam1001&amp;theme=radical" alt="Contribution Activity Graph"/>
 
 <sub>Stats and activity cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
 
@@ -421,6 +422,6 @@ Interested in collaborating on a project, discussing research, or exploring prof
 
 **Learn continuously. Build meaningfully. Contribute openly.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=130&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,24&amp;height=130&amp;section=footer" width="100%" alt="Footer"/>
 
 </div>
